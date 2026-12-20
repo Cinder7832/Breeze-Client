@@ -19,8 +19,8 @@
       "inputSupport": [
         "keyboardMouse"
       ],
-      "ageRating": null,
-      "contentDescriptors": [],
+      "ageRating": 16,
+      "contentDescriptors": ["Horror", "Themes of Violence"],
       "imageUrl": "https://github.com/Cinder7832/Nexus-Launcher/blob/main/images/pl3a5e-sav3-m3/cover.png",
       "heroUrl": "https://github.com/Cinder7832/Nexus-Launcher/blob/main/images/pl3a5e-sav3-m3/hero.png",
       "images": [],
@@ -51,7 +51,7 @@
       "inputSupport": [
         "keyboardMouse"
       ],
-      "ageRating": null,
+      "ageRating": 3,
       "contentDescriptors": [],
       "imageUrl": "",
       "heroUrl": "",
@@ -82,7 +82,7 @@
       "inputSupport": [
         "keyboardMouse"
       ],
-      "ageRating": null,
+      "ageRating": 3,
       "contentDescriptors": [],
       "imageUrl": "",
       "heroUrl": "",
@@ -114,8 +114,8 @@
       "inputSupport": [
         "keyboardMouse"
       ],
-      "ageRating": null,
-      "contentDescriptors": [],
+      "ageRating": 12,
+      "contentDescriptors": ["Psychological Horror"],
       "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/no-path/cover.jpg",
       "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/no-path/hero.jpg",
       "images": [],
@@ -146,7 +146,7 @@
       "inputSupport": [
         "keyboardMouse"
       ],
-      "ageRating": null,
+      "ageRating": 3,
       "contentDescriptors": [],
       "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/temporal-shift/cover.jpg",
       "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/temporal-shift/hero.jpg",
@@ -190,7 +190,7 @@
       "inputSupport": [
         "keyboardMouse"
       ],
-      "ageRating": null,
+      "ageRating": 7,
       "contentDescriptors": [],
       "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/gem-alert/cover.jpg",
       "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/gem-alert/hero.jpg",
@@ -226,7 +226,7 @@
         "keyboardMouse",
         "controller"
       ],
-      "ageRating": null,
+      "ageRating": 7,
       "contentDescriptors": [],
       "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/ravensdown/cover.jpg",
       "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/ravensdown/hero.jpg",
@@ -263,7 +263,7 @@
       "inputSupport": [
         "keyboardMouse"
       ],
-      "ageRating": null,
+      "ageRating": 12,
       "contentDescriptors": [],
       "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/rebound/cover.jpg",
       "heroUrl": "",
@@ -295,7 +295,7 @@
       "inputSupport": [
         "keyboardMouse"
       ],
-      "ageRating": null,
+      "ageRating": 12,
       "contentDescriptors": [],
       "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/momentum-unbound/cover.jpg",
       "heroUrl": "",
@@ -327,7 +327,7 @@
       "inputSupport": [
         "keyboardMouse"
       ],
-      "ageRating": null,
+      "ageRating": 3,
       "contentDescriptors": [],
       "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/l3gd-clicker/cover.jpg",
       "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/l3gd-clicker/hero.jpg",
@@ -359,8 +359,8 @@
       "inputSupport": [
         "keyboardMouse"
       ],
-      "ageRating": null,
-      "contentDescriptors": [],
+      "ageRating": 16,
+      "contentDescriptors": ["Horror", "Violence"],
       "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/the-night-shift-out-of-this-world/cover.jpg",
       "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/the-night-shift-out-of-this-world/hero.jpg",
       "images": [],
@@ -391,8 +391,8 @@
       "inputSupport": [
         "keyboardMouse"
       ],
-      "ageRating": null,
-      "contentDescriptors": [],
+      "ageRating": 16,
+      "contentDescriptors": ["Horror"],
       "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/the-hollowing/cover.jpg",
       "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/the-hollowing/hero.jpg",
       "images": [
@@ -426,7 +426,7 @@
       "inputSupport": [
         "keyboardMouse"
       ],
-      "ageRating": null,
+      "ageRating": 7,
       "contentDescriptors": [],
       "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/spiral/cover.jpg",
       "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/spiral/hero.jpg",
@@ -457,7 +457,7 @@
       "inputSupport": [
         "keyboardMouse"
       ],
-      "ageRating": null,
+      "ageRating": 3,
       "contentDescriptors": [],
       "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/blue-lock-clicker/cover.jpg",
       "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/blue-lock-clicker/hero.jpg",
@@ -493,7 +493,7 @@
         "keyboardMouse",
         "controller"
       ],
-      "ageRating": null,
+      "ageRating": 3,
       "contentDescriptors": [],
       "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/eroded-sands/cover.jpg",
       "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/eroded-sands/hero.jpg",
@@ -528,8 +528,8 @@
       "inputSupport": [
         "keyboardMouse"
       ],
-      "ageRating": null,
-      "contentDescriptors": [],
+      "ageRating": 18,
+      "contentDescriptors": ["Violence", "Language", "Gore", "Horror"],
       "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/momentum-bound/cover.jpg",
       "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/momentum-bound/hero.jpg",
       "images": [
@@ -563,7 +563,7 @@
       "inputSupport": [
         "keyboardMouse"
       ],
-      "ageRating": null,
+      "ageRating": 7,
       "contentDescriptors": [],
       "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/touhou-but-peak/cover.jpg",
       "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/touhou-but-peak/hero.jpg",
@@ -595,7 +595,7 @@
       "inputSupport": [
         "keyboardMouse"
       ],
-      "ageRating": null,
+      "ageRating": 3,
       "contentDescriptors": [],
       "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/mag-curse/cover.jpg",
       "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/mag-curse/hero.jpg",
@@ -626,7 +626,7 @@
       "inputSupport": [
         "keyboardMouse"
       ],
-      "ageRating": null,
+      "ageRating": 3,
       "contentDescriptors": [],
       "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/stride-zero/cover.jpg",
       "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/stride-zero/hero.jpg",
@@ -658,7 +658,7 @@
       "inputSupport": [
         "keyboardMouse"
       ],
-      "ageRating": null,
+      "ageRating": 12,
       "contentDescriptors": [],
       "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/a-knights-leap-of-faith/cover.jpg",
       "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/a-knights-leap-of-faith/hero.jpg",
@@ -690,7 +690,7 @@
       "inputSupport": [
         "keyboardMouse"
       ],
-      "ageRating": null,
+      "ageRating": 16,
       "contentDescriptors": [],
       "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/momentum-bound-demo/cover.jpg",
       "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/momentum-bound-demo/hero.png",
@@ -726,7 +726,7 @@
       "inputSupport": [
         "keyboardMouse"
       ],
-      "ageRating": null,
+      "ageRating": 3,
       "contentDescriptors": [],
       "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/rhat/cover.jpg",
       "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/rhat/hero.jpg",
@@ -758,7 +758,7 @@
       "inputSupport": [
         "keyboardMouse"
       ],
-      "ageRating": null,
+      "ageRating": 7,
       "contentDescriptors": [],
       "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/slime-impact-2d/cover.jpg",
       "heroUrl": "",
@@ -790,7 +790,7 @@
       "inputSupport": [
         "keyboardMouse"
       ],
-      "ageRating": null,
+      "ageRating": 7,
       "contentDescriptors": [],
       "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/earthling/cover.jpg",
       "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/earthling/hero.jpg",
@@ -822,7 +822,7 @@
       "inputSupport": [
         "keyboardMouse"
       ],
-      "ageRating": null,
+      "ageRating": 3,
       "contentDescriptors": [],
       "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/high-time/cover.jpg",
       "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/high-time/hero.jpg",
@@ -863,8 +863,8 @@
         "keyboardMouse",
         "controller"
       ],
-      "ageRating": null,
-      "contentDescriptors": [],
+      "ageRating": 16,
+      "contentDescriptors": ["Horror"],
       "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/spillways/cover.jpg",
       "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/spillways/hero.jpg",
       "images": [
@@ -898,7 +898,7 @@
       "inputSupport": [
         "keyboardMouse"
       ],
-      "ageRating": null,
+      "ageRating": 7,
       "contentDescriptors": [],
       "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/momentum/cover.jpg",
       "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/momentum/hero.jpg",
@@ -931,7 +931,7 @@
         "keyboardMouse",
         "controller"
       ],
-      "ageRating": null,
+      "ageRating": 7,
       "contentDescriptors": [],
       "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/cubo/cover.jpg",
       "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/cubo/hero.jpg",
@@ -968,7 +968,7 @@
         "keyboardMouse",
         "controller"
       ],
-      "ageRating": null,
+      "ageRating": 3,
       "contentDescriptors": [],
       "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/constructed/cover.jpg",
       "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/constructed/hero.jpg",
@@ -1006,7 +1006,7 @@
       "inputSupport": [
         "keyboardMouse"
       ],
-      "ageRating": null,
+      "ageRating": 7,
       "contentDescriptors": [],
       "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/small-problems/cover.jpg",
       "heroUrl": "",
@@ -1039,7 +1039,7 @@
       "inputSupport": [
         "keyboardMouse"
       ],
-      "ageRating": null,
+      "ageRating": 7,
       "contentDescriptors": [],
       "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/slime-impact/cover.jpg",
       "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/slime-impact/hero.jpg",
@@ -1079,8 +1079,8 @@
         "keyboardMouse",
         "controller"
       ],
-      "ageRating": null,
-      "contentDescriptors": [],
+      "ageRating": 12,
+      "contentDescriptors": ["Horror"],
       "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/the-forgotten-line/cover.jpg",
       "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/the-forgotten-line/hero.jpg",
       "images": [
@@ -1118,8 +1118,8 @@
       "inputSupport": [
         "keyboardMouse"
       ],
-      "ageRating": 18,
-      "contentDescriptors": ["sex"],
+      "ageRating": 12,
+      "contentDescriptors": [],
       "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/everdew/cover.jpg",
       "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/everdew/hero.jpg",
       "images": [
