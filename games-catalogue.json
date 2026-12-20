@@ -2,6 +2,38 @@
   "schemaVersion": 1,
   "games": [
     {
+      "id": "this-tragic-affair",
+      "name": "THIS TRAGIC AFFAIR",
+      "description": "Woe to you, oh earth and sea, for the devil sends the beast with wrath, because he knows the time is short. Let him who hath understanding reckon the number of the beast, for it is a human number. It's number is Six hundred and Sixty Six.'",
+      "developers": [
+        "Isaac Nash"
+      ],
+      "engine": "Python",
+      "categories": [
+        "2D",
+        "Horror"
+      ],
+      "playerModes": [
+        "singleplayer"
+      ],
+      "inputSupport": [
+        "keyboardMouse"
+      ],
+      "ageRating": 18,
+      "contentDescriptors": [ "Horror", "Themes of Violence" ],
+      "imageUrl": "https://github.com/Cinder7832/Nexus-Launcher/blob/main/images/this-tragic-affair/cover.png",
+      "heroUrl": "https://github.com/Cinder7832/Nexus-Launcher/blob/main/images/this-tragic-affair/hero.png",
+      "images": [],
+      "videos": [],
+      "version": "1.0.0",
+      "changelogUrl": "https://github.com/Cinder7832/Nexus-Launcher/blob/main/changelogs/this-tragic-affair.json",
+      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/this-tragic-affair-v1.0.0/THIS_TRAGIC_AFFAIR.zip",
+      "sha256": "4705e938ea33fa85010616663a4a8a2d2e26a2bd2726159e21dfb593cec2056e",
+      "sizeBytes": 30155408,
+      "launchExe": "THIS_TRAGIC_AFFAIR.exe",
+      "exeSha256": "1a9dca992d24c55013fabf86ae883f3f3dcaeb9998acb217d3c25c4de0415cf8"
+    },
+    {
       "id": "pl3a5e-sav3-m3",
       "name": "PL3A5E SAV3 M3",
       "description": "01010100 01101000 01101001 01110011 00100000 01101001 01110011 00100000 01101101 01111001 00100000 01101111 01101110 01101100 01111001 00100000 01101000 01101111 01110000 01100101 00101100 00100000 01101001 00100000 01100001 01101101 00100000 01100010 01100101 01100111 01100111 01101001 01101110 01100111 00100000 01111001 01101111 01110101",
@@ -20,7 +52,7 @@
         "keyboardMouse"
       ],
       "ageRating": 16,
-      "contentDescriptors": ["Horror", "Themes of Violence"],
+      "contentDescriptors": [ "Horror", "Themes of Violence" ],
       "imageUrl": "https://github.com/Cinder7832/Nexus-Launcher/blob/main/images/pl3a5e-sav3-m3/cover.png",
       "heroUrl": "https://github.com/Cinder7832/Nexus-Launcher/blob/main/images/pl3a5e-sav3-m3/hero.png",
       "images": [],
@@ -115,7 +147,7 @@
         "keyboardMouse"
       ],
       "ageRating": 12,
-      "contentDescriptors": ["Psychological Horror"],
+      "contentDescriptors": [ "Psychological Horror" ],
       "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/no-path/cover.jpg",
       "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/no-path/hero.jpg",
       "images": [],
@@ -360,7 +392,7 @@
         "keyboardMouse"
       ],
       "ageRating": 16,
-      "contentDescriptors": ["Horror", "Violence"],
+      "contentDescriptors": [ "Horror", "Violence" ],
       "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/the-night-shift-out-of-this-world/cover.jpg",
       "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/the-night-shift-out-of-this-world/hero.jpg",
       "images": [],
@@ -392,7 +424,7 @@
         "keyboardMouse"
       ],
       "ageRating": 16,
-      "contentDescriptors": ["Horror"],
+      "contentDescriptors": [ "Horror" ],
       "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/the-hollowing/cover.jpg",
       "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/the-hollowing/hero.jpg",
       "images": [
@@ -529,7 +561,7 @@
         "keyboardMouse"
       ],
       "ageRating": 18,
-      "contentDescriptors": ["Violence", "Language", "Gore", "Horror"],
+      "contentDescriptors": [ "Violence", "Language", "Gore", "Horror" ],
       "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/momentum-bound/cover.jpg",
       "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/momentum-bound/hero.jpg",
       "images": [
@@ -864,7 +896,7 @@
         "controller"
       ],
       "ageRating": 16,
-      "contentDescriptors": ["Horror"],
+      "contentDescriptors": [ "Horror" ],
       "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/spillways/cover.jpg",
       "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/spillways/hero.jpg",
       "images": [
@@ -1080,7 +1112,7 @@
         "controller"
       ],
       "ageRating": 12,
-      "contentDescriptors": ["Horror"],
+      "contentDescriptors": [ "Horror" ],
       "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/the-forgotten-line/cover.jpg",
       "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main/images/the-forgotten-line/hero.jpg",
       "images": [
