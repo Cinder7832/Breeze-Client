@@ -2,7 +2,7 @@
 
 // Downloads a release zip and reads what the catalogue needs from it: the
 // zip's SHA-256 and size, the exes inside it, and the SHA-256 of the exe to
-// launch. Shared by fill-catalogue-metadata.js and backfill-version-index.js.
+// launch. Part of fill-catalogue-metadata.js.
 //
 // No dependencies: only Node's built-in modules.
 

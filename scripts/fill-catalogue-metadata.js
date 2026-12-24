@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 "use strict";
 
-// Fills the optional install metadata in games-catalogue.json and
-// apps-catalogue.json from each entry's zip:
+// Fills the optional install metadata in catalogue/games.json and
+// catalogue/apps.json from each entry's zip:
 //
 //   sha256      SHA-256 of the zip
 //   sizeBytes   size of the zip in bytes
@@ -10,11 +10,11 @@
 //   exeSha256   SHA-256 of that exe
 //
 // It also keeps the versions index up to date: an entry that has
-// versions/<id>.json gets its current build written as the file's first
+// games/<id>/versions.json (or apps/<id>/versions.json) gets its current build written as the file's first
 // entry, and an entry whose version and zipUrl changed since the last commit
 // gets the file created (with both builds) and a "versionsUrl" field. When
-// the new release was committed before this ran, it can't do that: it finds
-// the earlier build in git history and prints the backfill command instead.
+// the new release was committed before this ran, it takes the earlier build
+// from git history.
 //
 // It warns when "version" doesn't match the <id>-v<version> release tag in
 // zipUrl. Existing launchExe values are kept (and checked against the zip).
@@ -25,8 +25,9 @@
 //   node scripts/fill-catalogue-metadata.js [--dry-run] [--only <id>]...
 //   node scripts/fill-catalogue-metadata.js --check
 //
-// --check downloads nothing: it fails when a versions file is invalid or its
-// first entry is not the catalogue entry's version, and warns (without
+// --check downloads nothing: it fails when a versions file is invalid, its
+// first entry is not the catalogue entry's version, or an address points at a
+// file that isn't in this repository, and warns (without
 // failing) when git history shows an earlier build of an entry that has no
 // versions file.
 //
@@ -39,7 +40,7 @@ const { execFileSync } = require("child_process");
 
 const { ROOT, CATALOGUES, findEntrySpans, setField, readCatalogue, applyEntryEdits } = require("./catalogue-text");
 const { listZipEntries, pickLaunchExe, inspectZip } = require("./catalogue-zip");
-const { versionsUrlFor, checkVersionIndex, readCatalogueHistory, findUnindexedBuilds, upsertLatestVersion } = require("./version-index");
+const { versionsUrlFor, checkVersionIndex, checkRepositoryAddresses, readCatalogueHistory, findUnindexedBuilds, upsertLatestVersion } = require("./version-index");
 
 const USAGE = [
   "Usage: node scripts/fill-catalogue-metadata.js [--dry-run] [--only <id>]...",
@@ -109,14 +110,14 @@ function readCommittedEntries({ file, key }) {
 function runCheck() {
   const catalogues = CATALOGUES.map((source) => ({ list: readCatalogue(source).list, history: readCatalogueHistory(source) }));
   const entries = catalogues.flatMap((catalogue) => catalogue.list);
-  const problems = checkVersionIndex(entries);
+  const problems = [...checkVersionIndex(entries), ...checkRepositoryAddresses(entries)];
   const warnings = findUnindexedBuilds(catalogues);
   const withFile = entries.filter((entry) => entry.versionsUrl).length;
   if (problems.length) {
-    console.log(`Versions index problems (${problems.length}):`);
+    console.log(`Catalogue problems (${problems.length}):`);
     for (const problem of problems) console.log(`- ${problem}`);
   } else {
-    console.log(`Versions index OK: ${withFile} of ${entries.length} entries have a versions file, and each starts with the catalogue's version.`);
+    console.log(`Catalogue OK: every address points at a file, and ${withFile} of ${entries.length} entries have a versions file that starts with the catalogue's version.`);
   }
   if (warnings.length) {
     console.log(`\nWarnings (${warnings.length}): an earlier build in git history is not in the versions index:`);
@@ -152,7 +153,7 @@ async function main() {
         const entry = list[idx];
         seen.add(entry.id);
         if (opts.only.size && !opts.only.has(entry.id)) continue;
-        const label = `${file.replace("-catalogue.json", "")}/${entry.id}`;
+        const label = `${source.key}/${entry.id}`;
         const warn = (msg) => { allWarnings.push(`${label}: ${msg}`); console.log(`  ! ${msg}`); };
 
         console.log(`\n${label}`);

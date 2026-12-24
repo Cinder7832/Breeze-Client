@@ -1,16 +1,18 @@
 "use strict";
 
-// Reads games-catalogue.json and apps-catalogue.json and edits single fields
+// Reads catalogue/games.json and catalogue/apps.json and edits single fields
 // in them as text, so their formatting and field order stay exactly as they
-// were. Shared by fill-catalogue-metadata.js and backfill-version-index.js.
+// were. Part of fill-catalogue-metadata.js.
 
 const fs = require("fs");
 const path = require("path");
 
 const ROOT = path.resolve(__dirname, "..");
+// `oldFiles` are the names a catalogue had before, for reading git history.
+// `key` is also the folder its items live in: games/<id>/ and apps/<id>/.
 const CATALOGUES = [
-  { file: "games-catalogue.json", key: "games" },
-  { file: "apps-catalogue.json", key: "apps" },
+  { file: "catalogue/games.json", key: "games", oldFiles: ["games-catalogue.json"] },
+  { file: "catalogue/apps.json", key: "apps", oldFiles: ["apps-catalogue.json"] },
 ];
 // Where a new field goes: right after the nearest earlier field of its group
 // that the entry already has.
