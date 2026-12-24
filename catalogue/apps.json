@@ -25,6 +25,78 @@
       "sizeBytes": 14835710,
       "launchExe": "Aseprite.exe",
       "exeSha256": "15763843627d4f9da86e5feaa2c2136dbb7b2e7298debb964507865598c69529"
+    },
+    {
+      "id": "stillwater-player",
+      "name": "Stillwater Player",
+      "description": "A small music player for MP3, FLAC, WAV, OGG, Opus and M4A/AAC. Your library is grouped by artist and album, with playlists, gapless playback, synced lyrics and a mini player.",
+      "developers": [
+        "Isaac Nash"
+      ],
+      "license": "MIT",
+      "categories": [
+        "Utility"
+      ],
+      "ageRating": null,
+      "contentDescriptors": [],
+      "imageUrl": "",
+      "heroUrl": "",
+      "images": [],
+      "videos": [],
+      "version": "1.0.0",
+      "zipUrl": "https://github.com/Cinder7832/Breeze-Client/releases/download/stillwater-player-v1.0.0/Stillwater.Player.zip",
+      "sha256": "3c08a8fd9e8cbd03edbaa437ac8e16cd2b4642bfc6463c5ed16ced31a6899e58",
+      "sizeBytes": 1212187,
+      "launchExe": "Stillwater Player.exe",
+      "exeSha256": "ae83d675fa62a2e28e1db9415c0ec72e4ef1171201d4948da95e79029ce907f5"
+    },
+    {
+      "id": "stillwater-reader",
+      "name": "Stillwater Reader",
+      "description": "A small e-book reader for EPUB, PDF, FB2, MOBI, AZW, CBZ comics, text and HTML. It has bookmarks, search and a library, and remembers your place in every book.",
+      "developers": [
+        "Isaac Nash"
+      ],
+      "license": "MIT",
+      "categories": [
+        "Utility"
+      ],
+      "ageRating": null,
+      "contentDescriptors": [],
+      "imageUrl": "",
+      "heroUrl": "",
+      "images": [],
+      "videos": [],
+      "version": "1.1.0",
+      "zipUrl": "https://github.com/Cinder7832/Breeze-Client/releases/download/stillwater-reader-v1.1.0/Stillwater.Reader.zip",
+      "sha256": "451b23b74d4a30be443131d8856f0df9aeec43df972731f2ecbf1e5437386eb3",
+      "sizeBytes": 335493,
+      "launchExe": "Stillwater Reader.exe",
+      "exeSha256": "9a1be26a0ff99b1e726ff9146a65125283491e69f4e9e65d33abe11cc990d1b1"
+    },
+    {
+      "id": "stillwater-video-player",
+      "name": "Stillwater Video Player",
+      "description": "A small video player with its controls in a separate window. It has subtitles, audio track choice, chapters, a queue and speed control, and resumes where you left off.",
+      "developers": [
+        "Isaac Nash"
+      ],
+      "license": "MIT",
+      "categories": [
+        "Utility"
+      ],
+      "ageRating": null,
+      "contentDescriptors": [],
+      "imageUrl": "",
+      "heroUrl": "",
+      "images": [],
+      "videos": [],
+      "version": "1.0.0",
+      "zipUrl": "https://github.com/Cinder7832/Breeze-Client/releases/download/stillwater-video-player-v1.0.0/Stillwater.Video.Player.zip",
+      "sha256": "279230c58f50afa9b5a3c2e32eced6c5b71861fc449267479772eedcca0fb4b0",
+      "sizeBytes": 296750,
+      "launchExe": "Stillwater Video Player.exe",
+      "exeSha256": "0e8fadb087132068453881a881889225ffe807e7b99899b3a0bcc825a0517946"
     }
   ]
 }
