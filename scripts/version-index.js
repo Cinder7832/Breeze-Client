@@ -87,29 +87,6 @@ function writeVersionsFile(id, versions, { dryRun = false } = {}) {
   return true;
 }
 
-// ---------------------------------------------------------------- changelog
-
-// The local changelog for a catalogue entry: { file, versions: [...newest
-// first], dates: Map(version -> date) }, or null when there is none.
-function readChangelog(entry) {
-  if (!isSafeId(entry.id)) return null;
-  const file = `${itemFolder(entry.id)}/changelog.json`;
-  const filePath = path.join(ROOT, file);
-  if (!fs.existsSync(filePath)) return null;
-  const data = JSON.parse(fs.readFileSync(filePath, "utf8"));
-  const entries = Array.isArray(data && data.entries) ? data.entries : [];
-  const versions = [];
-  const dates = new Map();
-  for (const item of entries) {
-    const version = String((item && item.version) || "").trim();
-    if (!version || dates.has(version)) continue;
-    versions.push(version);
-    const date = String(item.date || "").slice(0, 10);
-    dates.set(version, isDate(date) ? date : "");
-  }
-  return { file, versions, dates };
-}
-
 // Two versions of one item must never share a zip: returns one message per
 // clash of version string, zipUrl or sha256.
 function findDuplicateVersions(records) {
@@ -315,15 +292,14 @@ function findUnindexedBuilds(catalogues) {
 //   history   readCatalogueHistory() of the entry's catalogue. When the item
 //             has no versions file and `previous` shows no new release, an
 //             earlier build found here is used instead.
+//   releaseDateOf  the date of the GitHub release a zipUrl belongs to, or "".
 //
 // Returns { action, count, wantsVersionsUrl, notes, warnings }, where action
 // is "none" (single-version item), "created", "updated" or "unchanged".
-function upsertLatestVersion({ entry, previous = null, history = [], dryRun = false, today = new Date().toISOString().slice(0, 10) }) {
+function upsertLatestVersion({ entry, previous = null, history = [], releaseDateOf = () => "", dryRun = false, today = new Date().toISOString().slice(0, 10) }) {
   const out = { action: "none", count: 0, wantsVersionsUrl: false, notes: [], warnings: [] };
   if (!isSafeId(entry.id)) return out;
   const version = String(entry.version);
-  const changelog = readChangelog(entry);
-  const dateOf = (v) => (changelog && changelog.dates.get(v)) || "";
 
   const data = readVersionsFile(entry.id);
   let versions;
@@ -345,8 +321,8 @@ function upsertLatestVersion({ entry, previous = null, history = [], dryRun = fa
       out.warnings.push(`v${previous.version} has no sha256/sizeBytes in the committed catalogue, so ${versionsFile(entry.id)} was not created. Write it by hand, like another item's versions.json`);
       return out;
     }
-    versions = [normalizeVersion({ ...previous, date: dateOf(String(previous.version)), status: "active", statusReason: "" })];
-    if (!versions[0].date) out.warnings.push(`v${previous.version} has no changelog entry, so its date is empty in ${versionsFile(entry.id)}. Fill it in by hand`);
+    versions = [normalizeVersion({ ...previous, date: releaseDateOf(previous.zipUrl), status: "active", statusReason: "" })];
+    if (!versions[0].date) out.warnings.push(`v${previous.version} has no dated GitHub release, so its date is empty in ${versionsFile(entry.id)}. Fill it in by hand`);
   }
 
   if (!isHttps(entry.zipUrl) || !isSha256(entry.sha256) || !isSize(entry.sizeBytes)) {
@@ -363,13 +339,13 @@ function upsertLatestVersion({ entry, previous = null, history = [], dryRun = fa
     out.warnings.push(`the zip of published v${version} changed (sha256 ${existing.sha256} -> ${entry.sha256}). Never replace a published zip; bump the version instead`);
   }
   if (!entry.launchExe) out.warnings.push(`v${version} has no launchExe; set it in the catalogue and run this again`);
-  if (!dateOf(version) && !(existing && existing.date)) {
-    out.warnings.push(`no changelog entry for v${version}; today's date (${today}) was used in ${versionsFile(entry.id)}`);
+  if (!releaseDateOf(entry.zipUrl) && !(existing && existing.date)) {
+    out.warnings.push(`no dated GitHub release for v${version}; today's date (${today}) was used in ${versionsFile(entry.id)}`);
   }
 
   const latest = normalizeVersion({
     version,
-    date: dateOf(version) || (existing && existing.date) || today,
+    date: (existing && existing.date) || releaseDateOf(entry.zipUrl) || today,
     zipUrl: entry.zipUrl,
     sha256: entry.sha256,
     sizeBytes: entry.sizeBytes,

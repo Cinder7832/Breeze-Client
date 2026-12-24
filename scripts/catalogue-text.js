@@ -17,7 +17,7 @@ const CATALOGUES = [
 // Where a new field goes: right after the nearest earlier field of its group
 // that the entry already has.
 const FIELD_GROUPS = [
-  ["version", "changelogUrl", "versionsUrl"],
+  ["version", "versionsUrl"],
   ["zipUrl", "sha256", "sizeBytes", "launchExe", "exeSha256"],
 ];
 

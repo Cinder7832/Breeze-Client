@@ -67,26 +67,27 @@ It holds the games and apps Breeze offers, and Breeze's installers under [Releas
 
 ```text
 catalogue/     what the Store lists: games.json, apps.json, collections.json
-games/<id>/    one game: changelog.json, versions.json, images/, videos/
+games/<id>/    one game: versions.json, images/, videos/
 apps/<id>/     one app, laid out the same way
 scripts/       fills in and checks the catalogue (Node only, nothing to install)
 ```
 
 ### Releasing a game or update
 
-1. Upload the zip to a new GitHub Release tagged `<id>-v<version>` (for example `cubo-v0.5.0`). Never replace a published zip.
-2. Add the version at the top of the item's `changelog.json`.
-3. Set `version` and `zipUrl` in `catalogue/games.json` or `catalogue/apps.json`. For a new item, copy an existing entry and its folder's layout.
-4. Fill in the rest (checksum, size, exe name and `versions.json`), then check it:
+1. Upload the zip to a new GitHub Release tagged `<id>-v<version>` (for example `cubo-v0.5.0`), and write what changed in its release notes (Markdown). Breeze shows those notes within about 10 minutes. Never replace a published zip, and untick "Set as the latest release": that mark belongs to Breeze's own installer.
+2. Set `version` and `zipUrl` in `catalogue/games.json` or `catalogue/apps.json`. For a new item, copy an existing entry and its folder's layout.
+3. Fill in the rest (checksum, size, exe name and `versions.json`), then check it:
 
    ```powershell
    node scripts/fill-catalogue-metadata.js --only <id>
    node scripts/fill-catalogue-metadata.js --check
    ```
 
-5. Commit and push. Everyone gets it straight away.
+4. Commit and push. Everyone gets it straight away.
 
 To pull a version, set its `status` to `withdrawn` in `versions.json` with a `statusReason`; don't delete it.
+
+A zip that isn't on GitHub (Ravensdown) has no release to take notes and a date from: give its entry `dateAdded`.
 
 ---
 

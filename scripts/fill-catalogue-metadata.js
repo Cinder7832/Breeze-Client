@@ -40,6 +40,7 @@ const { execFileSync } = require("child_process");
 
 const { ROOT, CATALOGUES, findEntrySpans, setField, readCatalogue, applyEntryEdits } = require("./catalogue-text");
 const { listZipEntries, pickLaunchExe, inspectZip } = require("./catalogue-zip");
+const { listReleases, releaseTagOf, releaseDate } = require("./github-releases");
 const { versionsUrlFor, checkVersionIndex, checkRepositoryAddresses, readCatalogueHistory, findUnindexedBuilds, upsertLatestVersion } = require("./version-index");
 
 const USAGE = [
@@ -138,6 +139,10 @@ async function main() {
 
   const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), "nexus-catalogue-"));
   const allWarnings = [];
+  let releases = [];
+  try { releases = await listReleases(); } catch (err) { allWarnings.push(`release dates not read: ${err.message}`); }
+  const dateByTag = new Map(releases.map((release) => [release.tag_name, releaseDate(release)]));
+  const releaseDateOf = (zipUrl) => dateByTag.get(releaseTagOf(zipUrl)) || "";
   const seen = new Set();
   let changedEntries = 0;
 
@@ -187,7 +192,7 @@ async function main() {
 
         // The versions index, from the values just computed.
         try {
-          const index = upsertLatestVersion({ entry: { ...entry, ...proposed }, previous: committed.get(entry.id) || null, history, dryRun: opts.dryRun });
+          const index = upsertLatestVersion({ entry: { ...entry, ...proposed }, previous: committed.get(entry.id) || null, history, releaseDateOf, dryRun: opts.dryRun });
           index.warnings.forEach(warn);
           index.notes.forEach((note) => console.log(`  ${note}`));
           const versionsUrl = versionsUrlFor(entry.id);
