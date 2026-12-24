@@ -40,10 +40,11 @@
       "videos": [
         "https://raw.githubusercontent.com/Cinder7832/Breeze-Client/main/games/dont-forget-to-smile/videos/trailer.mp4"
       ],
-      "version": "0.4.1",
-      "zipUrl": "https://github.com/Cinder7832/Breeze-Client/releases/download/dont-forget-to-smile-v0.4.1/Dont.Forget.to.Smile.zip",
-      "sha256": "b756e55f1d6cce8a67c866e689bcfa6b00ebfe7703a0803401d8dabc9d2f7c48",
-      "sizeBytes": 283386949,
+      "version": "0.4.2",
+      "versionsUrl": "https://raw.githubusercontent.com/Cinder7832/Breeze-Client/main/games/dont-forget-to-smile/versions.json",
+      "zipUrl": "https://github.com/Cinder7832/Breeze-Client/releases/download/dont-forget-to-smile-v0.4.2/Dont.Forget.to.Smile.zip",
+      "sha256": "9cd5445387f545b48df3dee0c0c3dfdf101157955a56387da84bc954479c0b50",
+      "sizeBytes": 283415544,
       "launchExe": "Don't Forget to Smile.exe",
       "exeSha256": "4043fdf6a812dfadd4ab536ebff679df9d211ca1a6a4566b3fe214bdef45aeb9"
     },

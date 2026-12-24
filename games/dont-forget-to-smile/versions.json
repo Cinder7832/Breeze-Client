@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "id": "dont-forget-to-smile",
+  "versions": [
+    {
+      "version": "0.4.2",
+      "date": "2026-12-24",
+      "zipUrl": "https://github.com/Cinder7832/Breeze-Client/releases/download/dont-forget-to-smile-v0.4.2/Dont.Forget.to.Smile.zip",
+      "sha256": "9cd5445387f545b48df3dee0c0c3dfdf101157955a56387da84bc954479c0b50",
+      "sizeBytes": 283415544,
+      "launchExe": "Don't Forget to Smile.exe",
+      "exeSha256": "4043fdf6a812dfadd4ab536ebff679df9d211ca1a6a4566b3fe214bdef45aeb9",
+      "status": "active",
+      "statusReason": ""
+    }
+  ]
+}
