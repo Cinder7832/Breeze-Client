@@ -71,7 +71,6 @@ The launcher reads its Store from these files on `main`:
 | `apps-catalogue.json` | `{ "schemaVersion": 1, "apps": [ ... ] }`: every app in the Store, shown under **All Apps** |
 | `collections.json` | Curated collections of game ids (games only) |
 | `versions/<id>.json` | Every installable build of one game or app, newest first. Only for entries with more than one build (see [Versions](#versions)) |
-| `store.json` | **Frozen.** Read only by launchers older than 6.0.0. Do not add new entries here |
 
 Games and apps share one entry shape: `id`, `name`, `description`, `version`, `zipUrl`, `categories`, `developers`, `imageUrl`, `heroUrl`, `images`, `videos` and `changelogUrl`. Games also use `engine`, `inputSupport` and `playerModes`.
 
@@ -114,7 +113,7 @@ The top-level `version`, `zipUrl`, `sha256`, `sizeBytes`, `launchExe` and `exeSh
     {
       "version": "0.4.0",
       "date": "2026-05-28",
-      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/cubo-v0.4.0/Cubo.zip",
+      "zipUrl": "https://github.com/Cinder7832/Breeze-Client/releases/download/cubo-v0.4.0/Cubo.zip",
       "sha256": "...",
       "sizeBytes": 50881258,
       "launchExe": "Cubo.exe",
@@ -143,7 +142,7 @@ Rules:
 - **Never replace a published zip; bump the version.** A new build gets a new `version` and its own `<id>-v<version>` release. Launchers check every download against its `sha256`, and installed copies are identified by version, so a zip swapped under an existing version breaks installs and can't be told apart from the old one.
 - **Never delete a version to pull it.** Set `"status": "withdrawn"` and a `statusReason` by hand. It can no longer be installed, and copies already installed keep working and show the reason. Don't delete its release either.
 - An entry with a single build has no versions file and no `versionsUrl`.
-- `store.json` and launchers older than the versions feature ignore all of this: they read only the entry's top-level fields.
+- Launchers older than the versions feature ignore all of this: they read only the entry's top-level fields.
 
 ### Releasing a new version
 

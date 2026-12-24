@@ -21,7 +21,7 @@ const { ROOT } = require("./catalogue-text");
 
 const SCHEMA = 1;
 const VERSIONS_DIR = path.join(ROOT, "versions");
-const RAW_BASE = "https://raw.githubusercontent.com/Cinder7832/Nexus-Launcher/main";
+const RAW_BASE = "https://raw.githubusercontent.com/Cinder7832/Breeze-Client/main";
 const STATUSES = ["active", "withdrawn"];
 
 const isHttps = (value) => /^https:\/\/\S+$/.test(String(value || ""));

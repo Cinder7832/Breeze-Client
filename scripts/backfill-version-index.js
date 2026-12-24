@@ -53,7 +53,7 @@ const {
   checkVersionIndex,
 } = require("./version-index");
 
-const RELEASES_URL = "https://api.github.com/repos/Cinder7832/Nexus-Launcher/releases?per_page=100";
+const RELEASES_URL = "https://api.github.com/repos/Cinder7832/Breeze-Client/releases?per_page=100";
 const TAG_MAP_FILE = path.join(__dirname, "version-tag-map.json");
 const USAGE = "Usage: node scripts/backfill-version-index.js [--dry-run] [--only <id>]... [--accept-reupload <id>@<version>]...";
 

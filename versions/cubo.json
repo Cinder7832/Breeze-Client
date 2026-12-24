@@ -5,7 +5,7 @@
     {
       "version": "0.4.0",
       "date": "2026-05-28",
-      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/cubo-v0.4.0/Cubo.zip",
+      "zipUrl": "https://github.com/Cinder7832/Breeze-Client/releases/download/cubo-v0.4.0/Cubo.zip",
       "sha256": "e29bd3a9d3a5bae314f29ddb744bace1bac7f59e5cfbf07d59887c0f139edba2",
       "sizeBytes": 50881258,
       "launchExe": "Cubo.exe",
@@ -16,7 +16,7 @@
     {
       "version": "0.3.0",
       "date": "2026-04-17",
-      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/cubo-v0.3.0/Cubo.zip",
+      "zipUrl": "https://github.com/Cinder7832/Breeze-Client/releases/download/cubo-v0.3.0/Cubo.zip",
       "sha256": "fae254e520fe640fb70721289a3fd8dae51646af0659b09a12099167ad625a28",
       "sizeBytes": 50914946,
       "launchExe": "Cubo.exe",
@@ -27,7 +27,7 @@
     {
       "version": "0.2.11",
       "date": "2026-03-14",
-      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/cubo-v0.2.11/Cubo.zip",
+      "zipUrl": "https://github.com/Cinder7832/Breeze-Client/releases/download/cubo-v0.2.11/Cubo.zip",
       "sha256": "be4c4e2d6c47cc7ee0572a81bfa3f51615aed868c4da50b3c9ef65004414c9b4",
       "sizeBytes": 49531278,
       "launchExe": "Cubo.exe",
@@ -38,7 +38,7 @@
     {
       "version": "0.2.10",
       "date": "2026-03-14",
-      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/cubo-v0.2.10/Cubo.zip",
+      "zipUrl": "https://github.com/Cinder7832/Breeze-Client/releases/download/cubo-v0.2.10/Cubo.zip",
       "sha256": "0e951b4dc4ff369827b9aaa0da62f21ba6ea162594bc31ce643ed273712ce408",
       "sizeBytes": 49531245,
       "launchExe": "Cubo.exe",
@@ -49,7 +49,7 @@
     {
       "version": "0.2.9",
       "date": "2026-02-13",
-      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/cubo-v0.2.9/Cubo.zip",
+      "zipUrl": "https://github.com/Cinder7832/Breeze-Client/releases/download/cubo-v0.2.9/Cubo.zip",
       "sha256": "877d81e3f9cfe2b9a6e6401fec66558ce37e804171a0faf26173b97bb64c938d",
       "sizeBytes": 49458415,
       "launchExe": "Cubo.exe",
@@ -60,7 +60,7 @@
     {
       "version": "0.2.8",
       "date": "2026-02-12",
-      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/cubo-v0.2.8/Cubo.zip",
+      "zipUrl": "https://github.com/Cinder7832/Breeze-Client/releases/download/cubo-v0.2.8/Cubo.zip",
       "sha256": "7eb7aef37fa99264713349e4b0a02af19dd6e488324509933cb1a8b61f0bbaae",
       "sizeBytes": 49526756,
       "launchExe": "Cubo.exe",
@@ -71,7 +71,7 @@
     {
       "version": "0.2.7",
       "date": "2026-02-12",
-      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/cubo-v0.2.7/Cubo.zip",
+      "zipUrl": "https://github.com/Cinder7832/Breeze-Client/releases/download/cubo-v0.2.7/Cubo.zip",
       "sha256": "75fa12293d235106e29af1d4cc60c61bec953f5b08d38cc40d96f1fa3faa8d74",
       "sizeBytes": 49526982,
       "launchExe": "Cubo.exe",
@@ -82,7 +82,7 @@
     {
       "version": "0.2.6",
       "date": "2026-02-07",
-      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/cubo-v0.2.6/Cubo.zip",
+      "zipUrl": "https://github.com/Cinder7832/Breeze-Client/releases/download/cubo-v0.2.6/Cubo.zip",
       "sha256": "4b7a1fae478cec3cd1cbb6517cc26cde93bc9ac3f61126193d5319cb98dbabd1",
       "sizeBytes": 49522314,
       "launchExe": "Cubo.exe",
@@ -93,7 +93,7 @@
     {
       "version": "0.2.5",
       "date": "2026-02-05",
-      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/cubo-v0.2.5/Cubo.zip",
+      "zipUrl": "https://github.com/Cinder7832/Breeze-Client/releases/download/cubo-v0.2.5/Cubo.zip",
       "sha256": "d83829ed5b17bfc13210017ce2ec0cc11e0180e217ffbfda0ebcc619eca9e738",
       "sizeBytes": 49503975,
       "launchExe": "Cubo.exe",
@@ -104,7 +104,7 @@
     {
       "version": "0.2.4",
       "date": "2026-02-04",
-      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/cubo-v0.2.4/Cubo.zip",
+      "zipUrl": "https://github.com/Cinder7832/Breeze-Client/releases/download/cubo-v0.2.4/Cubo.zip",
       "sha256": "0f578cd43b82929adc73f7068e359a7013c82bc40d304e9c5e0a1431bc88589e",
       "sizeBytes": 49504173,
       "launchExe": "Cubo.exe",
@@ -115,7 +115,7 @@
     {
       "version": "0.2.3",
       "date": "2026-02-02",
-      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/cubo-v0.2.3/Cubo.zip",
+      "zipUrl": "https://github.com/Cinder7832/Breeze-Client/releases/download/cubo-v0.2.3/Cubo.zip",
       "sha256": "8277e4d1c32073cbf44c42aa21a9e9a910490c1556e840106c82a258de1fbd20",
       "sizeBytes": 49503413,
       "launchExe": "Cubo.exe",
@@ -126,7 +126,7 @@
     {
       "version": "0.2.2",
       "date": "2026-02-02",
-      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/cubo-v0.2.2/Cubo.zip",
+      "zipUrl": "https://github.com/Cinder7832/Breeze-Client/releases/download/cubo-v0.2.2/Cubo.zip",
       "sha256": "30012ea3d75457f48831ed48f8e9ea954f9397cafbf26ac6c42b40b2fb4c8699",
       "sizeBytes": 49458216,
       "launchExe": "Cubo.exe",
@@ -137,7 +137,7 @@
     {
       "version": "0.2.1",
       "date": "2026-02-02",
-      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/cubo-v0.2.1/Cubo.zip",
+      "zipUrl": "https://github.com/Cinder7832/Breeze-Client/releases/download/cubo-v0.2.1/Cubo.zip",
       "sha256": "84d8826ae68f1020fb9edf11173c2750391d2d59d7975523503e340ce362d7c3",
       "sizeBytes": 49611282,
       "launchExe": "Cubo.exe",
@@ -148,7 +148,7 @@
     {
       "version": "0.2.0",
       "date": "2026-02-02",
-      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/cubo-v0.2.0/Cubo.zip",
+      "zipUrl": "https://github.com/Cinder7832/Breeze-Client/releases/download/cubo-v0.2.0/Cubo.zip",
       "sha256": "27a30435d69b8a01ab856f85f8025f8e02dfcc77c6d5ca31005c5106ef885f7b",
       "sizeBytes": 49610933,
       "launchExe": "Cubo.exe",
@@ -159,7 +159,7 @@
     {
       "version": "0.1.0",
       "date": "2026-01-03",
-      "zipUrl": "https://github.com/Cinder7832/Nexus-Launcher/releases/download/cubo-v0.1.0/Cubo.zip",
+      "zipUrl": "https://github.com/Cinder7832/Breeze-Client/releases/download/cubo-v0.1.0/Cubo.zip",
       "sha256": "4b210987b8cb562af7bebca8f5cda736141c6a930cd6d079bfb0175316a10ff0",
       "sizeBytes": 48793337,
       "launchExe": "Cubo.exe",
