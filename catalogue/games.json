@@ -2,6 +2,52 @@
   "schemaVersion": 1,
   "games": [
     {
+      "id": "dont-forget-to-smile",
+      "name": "Don't Forget to Smile",
+      "description": "Welcome to the world of customer service, where every order is a challenge, every customer is a mystery, and one little mistake can throw everything into chaos. As the days go by, customers become increasingly demanding, orders grow more complicated, and the little things you need to remember start piling up. From confusing instructions and bizarre requests to unexpected anomalies and impossible expectations, you'll have to keep track of everything while making sure every order is just right. But remember: it's not just about getting the food out. It's about following the rules, noticing what's wrong, remembering what matters, and, above all... Don't forget to smile.",
+      "developers": [
+        "Devanand Asai",
+        "Hiro Starritt",
+        "Johan Cardozo",
+        "Riley Gough",
+        "Maksymilian Gorminski"
+      ],
+      "engine": "Unity Engine",
+      "categories": [
+        "3D"
+      ],
+      "playerModes": [
+        "singleplayer",
+        "multiplayer"
+      ],
+      "inputSupport": [
+        "keyboardMouse"
+      ],
+      "ageRating": 12,
+      "contentDescriptors": [],
+      "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Breeze-Client/main/games/dont-forget-to-smile/images/cover.png",
+      "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Breeze-Client/main/games/dont-forget-to-smile/images/hero.jpg",
+      "images": [
+        "https://raw.githubusercontent.com/Cinder7832/Breeze-Client/main/games/dont-forget-to-smile/images/shot-1.png",
+        "https://raw.githubusercontent.com/Cinder7832/Breeze-Client/main/games/dont-forget-to-smile/images/shot-2.png",
+        "https://raw.githubusercontent.com/Cinder7832/Breeze-Client/main/games/dont-forget-to-smile/images/shot-3.png",
+        "https://raw.githubusercontent.com/Cinder7832/Breeze-Client/main/games/dont-forget-to-smile/images/shot-4.jpg",
+        "https://raw.githubusercontent.com/Cinder7832/Breeze-Client/main/games/dont-forget-to-smile/images/shot-5.png",
+        "https://raw.githubusercontent.com/Cinder7832/Breeze-Client/main/games/dont-forget-to-smile/images/shot-6.png",
+        "https://raw.githubusercontent.com/Cinder7832/Breeze-Client/main/games/dont-forget-to-smile/images/shot-7.png",
+        "https://raw.githubusercontent.com/Cinder7832/Breeze-Client/main/games/dont-forget-to-smile/images/shot-8.png"
+      ],
+      "videos": [
+        "https://raw.githubusercontent.com/Cinder7832/Breeze-Client/main/games/dont-forget-to-smile/videos/trailer.mp4"
+      ],
+      "version": "0.4.1",
+      "zipUrl": "https://github.com/Cinder7832/Breeze-Client/releases/download/don%27t-forget-to-smile-v0.4.1/Don.t.Forget.to.Smile.zip",
+      "sha256": "b756e55f1d6cce8a67c866e689bcfa6b00ebfe7703a0803401d8dabc9d2f7c48",
+      "sizeBytes": 283386949,
+      "launchExe": "Don't Forget to Smile.exe",
+      "exeSha256": "4043fdf6a812dfadd4ab536ebff679df9d211ca1a6a4566b3fe214bdef45aeb9"
+    },
+    {
       "id": "this-tragic-affair",
       "name": "THIS TRAGIC AFFAIR",
       "description": "Woe to you, oh earth and sea, for the devil sends the beast with wrath, because he knows the time is short. Let him who hath understanding reckon the number of the beast, for it is a human number. It's number is Six hundred and Sixty Six.'",
