@@ -4,7 +4,7 @@
 
 # Breeze Client
 
-A free game launcher for Windows, with your games, friends and voice calls in one app.
+A free game launcher for Windows, with games, friends and voice calls in one app.
 
 **[Download for Windows](https://github.com/Cinder7832/Breeze-Client/releases/latest)** · [Website](https://cinder7832.github.io/Breeze-Client-Website/) · [All features](#all-features)
 
