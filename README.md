@@ -125,3 +125,9 @@
 - Breeze updates from inside the app, with pause, resume and an optional automatic download
 - One-button setup
 - An uninstaller that lets you choose whether to keep your games and apps
+
+---
+
+## License
+
+© 2026 Devanand Asai. All rights reserved.
