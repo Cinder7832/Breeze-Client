@@ -1,96 +1,127 @@
-# Breeze Client
+# Breeze Client Features
 
-**Breeze Client** is a free Windows game launcher. Browse games, install them with one click, launch from your library, chat with friends, and keep track of your playtime — all in one app.
+## Store
 
-**Website:** [Breeze Client Website](https://cinder7832.github.io/Breeze-Client-Website/)
+- **All Games, All Apps and Collections**: browse games, tools and utilities, or hand-picked collections
+- **Search, sort and filters**: filter by category, developer, game engine, player mode, input support, age rating and download size
+- **Card pop-ups**: rest the mouse on a card to see its description, engine, player modes and more
+- **Select several at once**: tick cards, or use Ctrl+click and Shift+click, then download them together
+- **Collections**: search inside one, download everything in it and follow the combined progress
+- **Random pick**: a dice button opens a random game, app or collection
 
----
+## Game and app pages
 
-## Features
+- **Media**: screenshots and trailers in a full-size viewer with zoom, rotate, copy and save
+- **Information**: developers, engine, category, player modes, input support, sizes and links
+- **Age ratings**: 3+, 7+, 12+, 16+ and 18+, with the reasons for each rating
+- **Community**: comments, replies, feature suggestions and bug reports
+- **Share links**: copy a link that opens the page in Breeze, or a web page for people who don't have it
 
-### Games
+## Installs, updates and versions
 
-- **Store** — Browse the catalog, search games, and switch between “all games” and curated **collections**
-- **Game pages** — Screenshots, trailers, descriptions, version info, and per-game changelogs
-- **Install & update** — One-click installs with pause, resume, and cancel; optional auto-update per game
-- **Library** — Everything you own in one place; launch, update, or uninstall from there
-- **Downloads** — See active and past downloads in one queue
-- **External games** — Add games from your PC that aren’t in the store (point at any `.exe`)
-- **Desktop shortcuts** — Create Windows shortcuts that still launch through Breeze (playtime counts)
-- **Quick launch** — Pin favorite games to the title bar for fast access
-- **Analytics** — Total playtime, most-played games, recently played, and install stats
-- **Playtime sync** — Time tracked locally; syncs to the cloud when you’re signed in
+- **One-click installs** for games and apps
+- **Automatic updates** in the background, which you can turn off for each game or app
+- **Several versions side by side**: download older versions and switch between them
+- **Changelogs** for every game and app, with search
+- **Fix install**: find a moved or renamed game again, or reinstall it
+- **Safety checks**: free space is checked before installing, and downloads are checked against their published checksum when there is one
 
-### Friends & chat (Socials)
+## Downloads
 
-- Add friends, send requests, and see who’s online
-- **Direct messages** — Real-time chat with typing indicators, replies, edits, and reactions
-- **Group chats** — Create groups, invite people, and manage members
-- **Rich chat** — GIFs, emoji, link previews, and pinned messages
-- **Message inbox** — Unread alerts show up in the notifications bell
-- **Profiles** — Avatar, banner, bio, username, favorite games, and liked games
-- **Game activity** — Let friends see what you’re playing (or turn it off in settings)
+- Pause, resume, cancel and retry, for one download or all of them
+- Downloads carry on after Breeze restarts
+- **Queue Mode** downloads one at a time, in an order you choose by dragging
+- Search your downloads by name
 
-### Community (on game pages)
+## Library
 
-- Leave **comments** on games
-- Submit **feature ideas** and **bug reports** tied to a specific title
-- Discuss and reply on community posts from other players
+- **Games, Apps and External tabs** for everything you have installed
+- **External exes**: add any game or app on your PC, with your own cover image
+- **Search, sort and filters**, including playtime and installed size
+- **Your own order**: drag tiles to arrange them
+- **Select several at once** to play, move, uninstall, share or create shortcuts for them together
+- **Desktop shortcuts** that still count your playtime
 
-### Account
+## Playtime and analytics
 
-- Play as a **guest**, or **sign in** with email/password or **Google**
-- Your account ties together friends, chat, playtime sync, profiles, and community posts
-- Password reset via email if you forget it
+- Playtime for games and usage time for apps, synced to your account
+- Daily playtime chart, most played, recently played and top games
+- The same dashboard for apps
+- Catalogue statistics, with top developers and developer tiers
 
-### Notifications & news
+## Friends and messages
 
-- **Announcements** — News and updates from the bell icon in the sidebar
-- **Inbox** — Friend and chat notifications in the same drawer
-- Desktop notifications for launcher updates, game updates, and new releases (all configurable)
+- Add, remove and block friends, and see who is online
+- Direct messages and group chats with typing indicators, replies, edits, reactions and pinned messages
+- **Pictures**: send up to 10 at once, with descriptions, spoilers, forwarding and a full viewer
+- **GIFs and emoji**, with GIF search from GIPHY and KLIPY
+- **Stickers**: search for them, save your favourites or make your own in the sticker maker
+- **Link previews**, including video titles for YouTube
+- **Chat search** with filters for pictures, GIFs, stickers, links and who sent it
+- Unread markers, drafts kept for each chat, and automatic retries when your connection drops
 
-### Settings & personalization
+## Groups
 
-- Choose where games are installed
-- Start on Windows login, start minimized, or **close to tray** instead of quitting
-- Pick your **start page** (Store or Library) and **launch mode** (windowed or maximized)
-- Grid layout — 3 to 6 columns in Store and Library
-- **Saved artwork** — Cache cover art for offline browsing
-- Check for launcher updates and read the **launcher changelog** from Settings
-- Send **bug reports** or **feature suggestions** for the launcher from the sidebar
+- Group photos, banners and names
+- Invites, member lists and ownership transfer
+- A Group settings window, with permissions and notification choices
 
----
+## Calls and voice rooms
 
-## This repository
+- Voice calls with friends, and a voice room for every group with up to 25 people
+- **Cameras** in every call
+- **Screen sharing** at up to 1440p and 60 frames per second, with sound
+- Focus, full screen and a pop-out window for streams
+- Encrypted sound and video
+- Voice activity or push to talk, which also works while you are in a game
+- Noise suppression, echo cancellation and automatic gain
+- A volume slider for each person and each stream
+- Invite cards, call history and shortcuts that work anywhere
 
-It holds the games and apps Breeze offers, and Breeze's installers under [Releases](https://github.com/Cinder7832/Breeze-Client/releases).
+## Activity and music
 
-```text
-catalogue/     what the Store lists: games.json, apps.json, collections.json
-games/<id>/    one game: versions.json, images/, videos/
-apps/<id>/     one app, laid out the same way
-scripts/       fills in and checks the catalogue (Node only, nothing to install)
-```
+- **Active Now** shows what your friends are playing, using and listening to
+- Music from Spotify, Apple Music, TIDAL, Deezer, YouTube, SoundCloud and more
+- Choose what you share, and whether everyone or only friends can see it
 
-### Releasing a game or update
+## Profiles
 
-1. Upload the zip to a new GitHub Release tagged `<id>-v<version>` (for example `cubo-v0.5.0`), and write what changed in its release notes (Markdown). Breeze shows those notes within about 10 minutes. Never replace a published zip, and untick "Set as the latest release": that mark belongs to Breeze's own installer.
-2. Set `version` and `zipUrl` in `catalogue/games.json` or `catalogue/apps.json`. For a new item, copy an existing entry and its folder's layout.
-3. Fill in the rest (checksum, size, exe name and `versions.json`), then check it:
+- Profile pictures and banners from an image, a GIF, a colour or a gradient
+- Display name, username, pronouns and bio
+- Social links, each with its site's logo
+- Badges for membership, developers, hours played and app usage
+- Favourite and liked games and apps
 
-   ```powershell
-   node scripts/fill-catalogue-metadata.js --only <id>
-   node scripts/fill-catalogue-metadata.js --check
-   ```
+## Accounts
 
-4. Commit and push. Everyone gets it straight away.
+- Use Breeze as a guest, or sign in with email or Google
+- Switch between up to eight saved accounts without signing in again
+- Change your password or delete your account from inside Breeze
 
-To pull a version, set its `status` to `withdrawn` in `versions.json` with a `statusReason`; don't delete it.
+## Notifications and sounds
 
-A zip that isn't on GitHub (Ravensdown) has no release to take notes and a date from: give its entry `dateAdded`.
+- Windows notifications and in-app cards, with a switch for each kind
+- **Do Not Disturb** for a set time, until you turn it off, or automatically while you play
+- Mute single chats, or get only replies from a group
+- Hide message previews
+- Replace any Breeze sound with your own audio file, then trim it and set its volume
+- **Announcements** from the Breeze team, under the bell
 
----
+## Settings and everyday use
 
-## License
+- Start with Windows, start minimized and close to tray
+- Choose whether Breeze opens on the Store or the Library
+- Choose where games and apps are installed, and see how much space they use on each drive
+- Pin games and apps to the title bar and the tray menu
+- Search every setting
+- **Offline mode**: your installed games stay playable, and playtime syncs when you reconnect
+- Remembers its window size, position and monitor
+- Keyboard shortcuts, such as Ctrl+F to search and Ctrl+B to collapse the sidebar
+- Supports the Windows settings that turn off animations and transparency
+- Send feature suggestions and bug reports for Breeze itself
 
-© 2026 Devanand Asai. All rights reserved.
+## Breeze updates and setup
+
+- Breeze updates from inside the app, with pause, resume and an optional automatic download
+- One-button setup
+- An uninstaller that lets you choose whether to keep your games and apps
