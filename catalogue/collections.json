@@ -1,30 +1,36 @@
 {
   "collections": [
     {
+      "title": "Stillwater Suite",
+      "description": "A collection of useful little tools",
+      "id": [ "stillwater-player", "stillwater-reader", "stillwater-writer", "stillwater-video-player"],
+      "gameIds": [ "stillwater-player", "stillwater-reader", "stillwater-writer", "stillwater-video-player" ]
+    },
+    {
       "title": "Craig Series",
       "description": "The saga of Craig the tophat",
-      "id": ["momentum-unbound","momentum-bound","momentum-bound-demo", "rhat", "high-time", "spillways", "momentum", "everdew"],
-      "gameIds": ["momentum-unbound","momentum-bound","momentum-bound-demo", "rhat", "high-time", "spillways", "momentum", "everdew"]
+      "id": [ "momentum-unbound", "momentum-bound", "momentum-bound-demo", "rhat", "high-time", "spillways", "momentum", "everdew" ],
+      "gameIds": [ "momentum-unbound", "momentum-bound", "momentum-bound-demo", "rhat", "high-time", "spillways", "momentum", "everdew" ]
     },
     {
       "title": "Momentum Series",
-      "id": ["momentum-unbound", "momentum-bound","momentum-bound-demo", "momentum"],
-      "gameIds": ["momentum-unbound", "momentum-bound","momentum-bound-demo", "momentum"]
+      "id": [ "momentum-unbound", "momentum-bound", "momentum-bound-demo", "momentum" ],
+      "gameIds": [ "momentum-unbound", "momentum-bound", "momentum-bound-demo", "momentum" ]
     },
     {
       "title": "Slime Impact Series",
-      "id": ["slime-impact", "slime-impact-2d"],
-      "gameIds": ["slime-impact", "slime-impact-2d"]
+      "id": [ "slime-impact", "slime-impact-2d" ],
+      "gameIds": [ "slime-impact", "slime-impact-2d" ]
     },
     {
       "title": "Team Chiburren",
-      "id": ["everdew", "rebound"],
-      "gameIds": ["everdew", "rebound"]
+      "id": [ "everdew", "rebound" ],
+      "gameIds": [ "everdew", "rebound" ]
     },
     {
       "title": "Lonley Devs",
-      "id": ["spillways"],
-      "gameIds": ["spillways"]
+      "id": [ "spillways" ],
+      "gameIds": [ "spillways" ]
     }
   ]
 }
