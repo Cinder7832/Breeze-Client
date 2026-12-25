@@ -1,6 +1,66 @@
-# Breeze Client Features
+<div align="center">
 
-## Store
+<img src="docs/images/logo.png" alt="" width="96">
+
+# Breeze Client
+
+A free game launcher for Windows, with your games, friends and voice calls in one app.
+
+**[Download for Windows](https://github.com/Cinder7832/Breeze-Client/releases/latest)** · [Website](https://cinder7832.github.io/Breeze-Client-Website/) · [All features](#all-features)
+
+[![Latest version](https://img.shields.io/github/v/release/Cinder7832/Breeze-Client?label=version&color=5A44D2)](https://github.com/Cinder7832/Breeze-Client/releases/latest)
+
+<img src="docs/images/store.webp" alt="The Breeze Store, showing a grid of game covers with a search bar above it">
+
+</div>
+
+## Highlights
+
+- **Store**: browse games, apps and hand-picked collections, and install them with one click
+- **Library**: keep everything in one place, including games and apps already on your PC
+- **Versions**: stay on the latest version automatically, or keep older ones side by side
+- **Downloads**: pause, resume and queue them; they carry on after a restart
+- **Playtime**: see what you play most, synced to your account
+- **Friends and groups**: chat with pictures, GIFs, stickers and reactions
+- **Voice rooms**: talk in groups of up to 25 people, with cameras and screen sharing at up to 1440p and 60 frames per second
+- **Offline mode**: your installed games stay playable without a connection
+
+| Game page | Library |
+| :---: | :---: |
+| <img src="docs/images/game-page.webp" alt="The page for the game Everdew, with its banner, screenshots, comments and a Play button"> | <img src="docs/images/library.webp" alt="The Breeze Library, showing installed games with their version and playtime"> |
+
+## Download and install
+
+1. Open the [latest release](https://github.com/Cinder7832/Breeze-Client/releases/latest) and download `Breeze.Client.Setup` (the `.exe` file under **Assets**).
+2. Run it and press **Install**.
+3. Continue as a guest, or sign in with email or Google. Friends, chat and calls need an account.
+
+**Requirements:** Windows 10 or 11 (64-bit), and an internet connection for the Store, downloads and chat.
+
+> [!NOTE]
+> Windows may say it protected your PC, because the installer isn't code-signed yet. If you downloaded it from this page, choose **More info**, then **Run anyway**.
+
+Breeze tells you when a new version is ready. To remove it, open **Settings > Apps** in Windows; you choose whether to keep your games and apps.
+
+## Privacy
+
+- As a guest, your playtime stays on your PC.
+- The games and apps you use are visible to anyone signed in to Breeze by default. You can limit that to friends or turn it off in Settings.
+- Sharing the music you listen to is off until you turn it on.
+- Sound and video in calls are encrypted, and the media service that carries them can't read them.
+
+## Help and feedback
+
+In Breeze, open **More** (the three dots in the sidebar) and choose **Bug report** or **Feature suggestion**. You don't need an account.
+
+For a problem with one game or app, use **Community** on its page.
+
+## All features
+
+Select a section to open it.
+
+<details>
+<summary><strong>Store</strong></summary>
 
 - **All Games, All Apps and Collections**: browse games, tools and utilities, or hand-picked collections
 - **Search, sort and filters**: filter by category, developer, game engine, player mode, input support, age rating and download size
@@ -9,7 +69,10 @@
 - **Collections**: search inside one, download everything in it and follow the combined progress
 - **Random pick**: a dice button opens a random game, app or collection
 
-## Game and app pages
+</details>
+
+<details>
+<summary><strong>Game and app pages</strong></summary>
 
 - **Media**: screenshots and trailers in a full-size viewer with zoom, rotate, copy and save
 - **Information**: developers, engine, category, player modes, input support, sizes and links
@@ -17,7 +80,10 @@
 - **Community**: comments, replies, feature suggestions and bug reports
 - **Share links**: copy a link that opens the page in Breeze, or a web page for people who don't have it
 
-## Installs, updates and versions
+</details>
+
+<details>
+<summary><strong>Installs, updates and versions</strong></summary>
 
 - **One-click installs** for games and apps
 - **Automatic updates** in the background, which you can turn off for each game or app
@@ -26,14 +92,20 @@
 - **Fix install**: find a moved or renamed game again, or reinstall it
 - **Safety checks**: free space is checked before installing, and downloads are checked against their published checksum when there is one
 
-## Downloads
+</details>
+
+<details>
+<summary><strong>Downloads</strong></summary>
 
 - Pause, resume, cancel and retry, for one download or all of them
 - Downloads carry on after Breeze restarts
 - **Queue Mode** downloads one at a time, in an order you choose by dragging
 - Search your downloads by name
 
-## Library
+</details>
+
+<details>
+<summary><strong>Library</strong></summary>
 
 - **Games, Apps and External tabs** for everything you have installed
 - **External exes**: add any game or app on your PC, with your own cover image
@@ -42,14 +114,20 @@
 - **Select several at once** to play, move, uninstall, share or create shortcuts for them together
 - **Desktop shortcuts** that still count your playtime
 
-## Playtime and analytics
+</details>
+
+<details>
+<summary><strong>Playtime and analytics</strong></summary>
 
 - Playtime for games and usage time for apps, synced to your account
 - Daily playtime chart, most played, recently played and top games
 - The same dashboard for apps
 - Catalogue statistics, with top developers and developer tiers
 
-## Friends and messages
+</details>
+
+<details>
+<summary><strong>Friends and messages</strong></summary>
 
 - Add, remove and block friends, and see who is online
 - Direct messages and group chats with typing indicators, replies, edits, reactions and pinned messages
@@ -60,13 +138,19 @@
 - **Chat search** with filters for pictures, GIFs, stickers, links and who sent it
 - Unread markers, drafts kept for each chat, and automatic retries when your connection drops
 
-## Groups
+</details>
+
+<details>
+<summary><strong>Groups</strong></summary>
 
 - Group photos, banners and names
 - Invites, member lists and ownership transfer
 - A Group settings window, with permissions and notification choices
 
-## Calls and voice rooms
+</details>
+
+<details>
+<summary><strong>Calls and voice rooms</strong></summary>
 
 - Voice calls with friends, and a voice room for every group with up to 25 people
 - **Cameras** in every call
@@ -78,13 +162,19 @@
 - A volume slider for each person and each stream
 - Invite cards, call history and shortcuts that work anywhere
 
-## Activity and music
+</details>
+
+<details>
+<summary><strong>Activity and music</strong></summary>
 
 - **Active Now** shows what your friends are playing, using and listening to
 - Music from Spotify, Apple Music, TIDAL, Deezer, YouTube, SoundCloud and more
 - Choose what you share, and whether everyone or only friends can see it
 
-## Profiles
+</details>
+
+<details>
+<summary><strong>Profiles</strong></summary>
 
 - Profile pictures and banners from an image, a GIF, a colour or a gradient
 - Display name, username, pronouns and bio
@@ -92,13 +182,19 @@
 - Badges for membership, developers, hours played and app usage
 - Favourite and liked games and apps
 
-## Accounts
+</details>
+
+<details>
+<summary><strong>Accounts</strong></summary>
 
 - Use Breeze as a guest, or sign in with email or Google
 - Switch between up to eight saved accounts without signing in again
 - Change your password or delete your account from inside Breeze
 
-## Notifications and sounds
+</details>
+
+<details>
+<summary><strong>Notifications and sounds</strong></summary>
 
 - Windows notifications and in-app cards, with a switch for each kind
 - **Do Not Disturb** for a set time, until you turn it off, or automatically while you play
@@ -107,7 +203,10 @@
 - Replace any Breeze sound with your own audio file, then trim it and set its volume
 - **Announcements** from the Breeze team, under the bell
 
-## Settings and everyday use
+</details>
+
+<details>
+<summary><strong>Settings and everyday use</strong></summary>
 
 - Start with Windows, start minimized and close to tray
 - Choose whether Breeze opens on the Store or the Library
@@ -120,13 +219,16 @@
 - Supports the Windows settings that turn off animations and transparency
 - Send feature suggestions and bug reports for Breeze itself
 
-## Breeze updates and setup
+</details>
+
+<details>
+<summary><strong>Breeze updates and setup</strong></summary>
 
 - Breeze updates from inside the app, with pause, resume and an optional automatic download
 - One-button setup
 - An uninstaller that lets you choose whether to keep your games and apps
 
----
+</details>
 
 ## License
 
