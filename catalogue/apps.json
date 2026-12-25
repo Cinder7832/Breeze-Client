@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "apps": [
     {
+      "id": "stillwater-writer",
+      "name": "Stillwater Writer",
+      "description": "Stillwater Writer is a simple text editor for creating and editing files such as .docx and .txt",
+      "developers": [
+        "Isaac Nash"
+      ],
+      "license": "MIT",
+      "categories": [
+        "Utility"
+      ],
+      "ageRating": 3,
+      "contentDescriptors": [],
+      "imageUrl": "https://github.com/Cinder7832/Breeze-Client/blob/main/apps/stillwater-writer/cover.png",
+      "heroUrl": "https://github.com/Cinder7832/Breeze-Client/blob/main/apps/stillwater-writer/hero.png",
+      "images": [],
+      "videos": [],
+      "version": "1.0.0",
+      "zipUrl": "https://github.com/Cinder7832/Breeze-Client/releases/download/stillwater-writer-v1.0.0/Stillwater.Writer.zip",
+      "sha256": "344ce6bb1fb367fe159dcc6e6ee94488949143abe367d50fd8f19a31dd295069",
+      "sizeBytes": 413306,
+      "launchExe": "Stillwater Writer.exe",
+      "exeSha256": "10272f91607805cd58af1cb634036493ef1a56d61d9b3bb90b488faa3220ceb6"
+    },
+    {
       "id": "aseprite",
       "name": "Aseprite",
       "description": "Animated sprite editor and pixel art tool.",
@@ -37,18 +61,18 @@
       "categories": [
         "Utility"
       ],
-      "ageRating": null,
+      "ageRating": 3,
       "contentDescriptors": [],
-      "imageUrl": "",
-      "heroUrl": "",
+      "imageUrl": "https://github.com/Cinder7832/Breeze-Client/blob/main/apps/stillwater-player/cover.png",
+      "heroUrl": "https://github.com/Cinder7832/Breeze-Client/blob/main/apps/stillwater-player/hero.png",
       "images": [],
       "videos": [],
-      "version": "1.0.0",
-      "zipUrl": "https://github.com/Cinder7832/Breeze-Client/releases/download/stillwater-player-v1.0.0/Stillwater.Player.zip",
-      "sha256": "3c08a8fd9e8cbd03edbaa437ac8e16cd2b4642bfc6463c5ed16ced31a6899e58",
-      "sizeBytes": 1212187,
+      "version": "1.1.0",
+      "zipUrl": "https://github.com/Cinder7832/Breeze-Client/releases/download/stillwater-player-v1.1.0/Stillwater.Player.zip",
+      "sha256": "ab8d3192b027ae3e4928865188c7a0a50bbd9ab894a28589fe29bdd08059afb8",
+      "sizeBytes": 1283877,
       "launchExe": "Stillwater Player.exe",
-      "exeSha256": "ae83d675fa62a2e28e1db9415c0ec72e4ef1171201d4948da95e79029ce907f5"
+      "exeSha256": "353a25ebf09cf068194e473b2a23730dd0254eb2bdc7254308390fdc1b123241"
     },
     {
       "id": "stillwater-reader",
@@ -63,16 +87,16 @@
       ],
       "ageRating": null,
       "contentDescriptors": [],
-      "imageUrl": "",
-      "heroUrl": "",
+      "imageUrl": "https://github.com/Cinder7832/Breeze-Client/blob/main/apps/stillwater-reader/cover.png",
+      "heroUrl": "https://github.com/Cinder7832/Breeze-Client/blob/main/apps/stillwater-reader/hero.png",
       "images": [],
       "videos": [],
-      "version": "1.1.0",
-      "zipUrl": "https://github.com/Cinder7832/Breeze-Client/releases/download/stillwater-reader-v1.1.0/Stillwater.Reader.zip",
-      "sha256": "451b23b74d4a30be443131d8856f0df9aeec43df972731f2ecbf1e5437386eb3",
-      "sizeBytes": 335493,
+      "version": "1.2.0",
+      "zipUrl": "https://github.com/Cinder7832/Breeze-Client/releases/download/stillwater-reader-v1.2.0/Stillwater.Reader.zip",
+      "sha256": "32ca850e185193e51af6494760f7abf1fa9913149806c48cbcdc771c8c8febde",
+      "sizeBytes": 432097,
       "launchExe": "Stillwater Reader.exe",
-      "exeSha256": "9a1be26a0ff99b1e726ff9146a65125283491e69f4e9e65d33abe11cc990d1b1"
+      "exeSha256": "741e31a92a6238958c12efd4277cfdd47bbf74f17aab07dfc009a0ec0209ee81"
     },
     {
       "id": "stillwater-video-player",
@@ -87,16 +111,16 @@
       ],
       "ageRating": null,
       "contentDescriptors": [],
-      "imageUrl": "",
-      "heroUrl": "",
+      "imageUrl": "https://github.com/Cinder7832/Breeze-Client/blob/main/apps/stillwater-video-player/cover.png",
+      "heroUrl": "https://github.com/Cinder7832/Breeze-Client/blob/main/apps/stillwater-video-player/hero.png",
       "images": [],
       "videos": [],
-      "version": "1.0.0",
-      "zipUrl": "https://github.com/Cinder7832/Breeze-Client/releases/download/stillwater-video-player-v1.0.0/Stillwater.Video.Player.zip",
-      "sha256": "279230c58f50afa9b5a3c2e32eced6c5b71861fc449267479772eedcca0fb4b0",
-      "sizeBytes": 296750,
+      "version": "1.1.0",
+      "zipUrl": "https://github.com/Cinder7832/Breeze-Client/releases/download/stillwater-video-player-v1.1.0/Stillwater.Video.Player.zip",
+      "sha256": "38fe8f03966c8faa162d0a8b806929ebe175480708030269c8f99f4443675269",
+      "sizeBytes": 375964,
       "launchExe": "Stillwater Video Player.exe",
-      "exeSha256": "0e8fadb087132068453881a881889225ffe807e7b99899b3a0bcc825a0517946"
+      "exeSha256": "fa47eae4571caebe8cc5db0a1e60fe0ee212e9409c8d8a90073b810fa8347cfe"
     }
   ]
 }
