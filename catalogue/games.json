@@ -2,6 +2,28 @@
   "schemaVersion": 1,
   "games": [
     {
+      "id": "bloodspire",
+      "name": "Bloodspire",
+      "description": "BLOODSPIRE: Castle Dracula.\n\nJonathan is somewhere inside. Take him back.\n\nSeven weeks without a word, and Mina Murray will wait no longer. She follows Jonathan Harker's trail from London to the Borgo Pass and on into the castle of Count Dracula.\n\nFight through 11 chapters in this first-person gothic horror adventure. From wolf-infested roads to flooded dungeons, bone crypts and the Count's tower, wield different magical spells, learn the weaknesses of different monsters and face a variety of bosses, including Dracula himself.\n\nBut magic alone won't bring Jonathan home. Solve the castle's puzzles, hunt for its secrets and gather the lost pages of his journal.",
+      "developers": [ "Your Name" ],
+      "engine": "Unity Engine",
+      "categories": [ "3D" ],
+      "playerModes": [ "singleplayer" ],
+      "inputSupport": [ "keyboardMouse" ],
+      "ageRating": 16,
+      "contentDescriptors": [],
+      "imageUrl": "https://raw.githubusercontent.com/Cinder7832/Breeze-Client/main/games/bloodspire/images/cover.png",
+      "heroUrl": "https://raw.githubusercontent.com/Cinder7832/Breeze-Client/main/games/bloodspire/images/hero.png",
+      "images": [],
+      "videos": [],
+      "version": "1.0.0",
+      "zipUrl": "https://github.com/Cinder7832/Breeze-Client/releases/download/bloodspire-v1.0.0/Bloodspire.zip",
+      "sha256": "7dd7b3c43d08454c1dfa72679703861b10f9db2132655157dd86953f43f7e14d",
+      "sizeBytes": 31552052,
+      "launchExe": "Bloodspire.exe",
+      "exeSha256": "402a055fd3f883fc7c97959b31fb800abef1b534d934dab6a0d2d985699985b1"
+    },
+    {
       "id": "dont-forget-to-smile",
       "name": "Don't Forget to Smile",
       "description": "Welcome to the world of customer service, where every order is a challenge, every customer is a mystery, and one little mistake can throw everything into chaos. As the days go by, customers become increasingly demanding, orders grow more complicated, and the little things you need to remember start piling up. From confusing instructions and bizarre requests to unexpected anomalies and impossible expectations, you'll have to keep track of everything while making sure every order is just right. But remember: it's not just about getting the food out. It's about following the rules, noticing what's wrong, remembering what matters, and, above all... Don't forget to smile.",
