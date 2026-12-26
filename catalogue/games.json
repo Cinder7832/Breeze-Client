@@ -7,7 +7,7 @@
       "description": "BLOODSPIRE: Castle Dracula.\n\nJonathan is somewhere inside. Take him back.\n\nSeven weeks without a word, and Mina Murray will wait no longer. She follows Jonathan Harker's trail from London to the Borgo Pass and on into the castle of Count Dracula.\n\nFight through 11 chapters in this first-person gothic horror adventure. From wolf-infested roads to flooded dungeons, bone crypts and the Count's tower, wield different magical spells, learn the weaknesses of different monsters and face a variety of bosses, including Dracula himself.\n\nBut magic alone won't bring Jonathan home. Solve the castle's puzzles, hunt for its secrets and gather the lost pages of his journal.",
       "developers": [ "Isaac Nash" ],
       "engine": "Python",
-      "categories": [ "3D" ],
+      "categories": [ "3D", "Horror" ],
       "playerModes": [ "singleplayer" ],
       "inputSupport": [ "keyboardMouse", "Controller" ],
       "ageRating": 16,
