@@ -368,8 +368,26 @@ function upsertLatestVersion({ entry, previous = null, history = [], releaseDate
   return out;
 }
 
+// ---------------------------------------------------------------- withdraw
+
+// Stops one version from being installed. An item with a single build gets its
+// versions file here, because that is where a version's status lives.
+// Returns whether the file changed. Throws when there is no such version.
+function withdrawVersion({ entry, version, reason, releaseDateOf = () => "" }) {
+  const data = readVersionsFile(entry.id);
+  const versions = data
+    ? data.versions.map(normalizeVersion)
+    : [normalizeVersion({ ...entry, date: releaseDateOf(entry.zipUrl), status: "active", statusReason: "" })];
+  const record = versions.find((r) => r.version === String(version));
+  if (!record) throw new Error(`${entry.id} has no version ${version}`);
+  record.status = "withdrawn";
+  record.statusReason = String(reason || "").trim();
+  return writeVersionsFile(entry.id, versions);
+}
+
 module.exports = {
   SCHEMA,
+  RAW_BASE,
   STATUSES,
   isHttps,
   isSha256,
@@ -386,4 +404,5 @@ module.exports = {
   findEarlierBuild,
   findUnindexedBuilds,
   upsertLatestVersion,
+  withdrawVersion,
 };

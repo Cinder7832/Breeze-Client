@@ -120,6 +120,8 @@ function listZipEntries(zipPath) {
       const nameLen = cd.readUInt16LE(p + 28);
       const extraLen = cd.readUInt16LE(p + 30);
       const commentLen = cd.readUInt16LE(p + 32);
+      const madeBy = cd.readUInt8(p + 5);
+      const externalAttributes = cd.readUInt32LE(p + 38);
       let localOffset = cd.readUInt32LE(p + 42);
       const nameBuf = cd.subarray(p + 46, p + 46 + nameLen);
       // Bit 11 means UTF-8; otherwise it is CP437, which matches ASCII names.
@@ -136,7 +138,7 @@ function listZipEntries(zipPath) {
         }
         e += 4 + len;
       }
-      entries.push({ name, flags, method, compressedSize, uncompressedSize, localOffset });
+      entries.push({ name, flags, method, compressedSize, uncompressedSize, localOffset, madeBy, externalAttributes });
       p += 46 + nameLen + extraLen + commentLen;
     }
     return entries;
@@ -187,7 +189,7 @@ function pickLaunchExe(exeNames) {
 
 // ---------------------------------------------------------------- inspect
 
-// Downloads one zip to zipPath, reads its metadata, and deletes it again.
+// Reads the metadata of a zip that is already on disk.
 //
 //   launchExe    the exe the catalogue already names: kept, and reported as a
 //                warning when the zip doesn't contain it
@@ -195,46 +197,53 @@ function pickLaunchExe(exeNames) {
 //                is one of them (an older build of an entry whose current
 //                launchExe is known)
 //
-// Returns { sha256, sizeBytes, exes, launchExe?, exeSha256?, warnings }.
+// Returns { files, exes, launchExe?, exeSha256?, warnings }.
 // launchExe is set only when it was picked here, not when it was passed in.
+async function inspectLocalZip({ zipPath, launchExe = "", fallbackExe = "" }) {
+  const result = { warnings: [] };
+  const files = listZipEntries(zipPath).filter((e) => !e.name.endsWith("/"));
+  const exes = files.filter((e) => e.name.toLowerCase().endsWith(".exe"));
+  result.files = files;
+  result.exes = exes.map((e) => e.name);
+
+  const clean = (value) => String(value || "").trim().replace(/\\/g, "/");
+  const byName = (name) => exes.find((e) => e.name.toLowerCase() === name.toLowerCase());
+  let exeEntry = null;
+  const current = clean(launchExe);
+  if (current) {
+    exeEntry = byName(current);
+    if (!exeEntry) result.warnings.push(`launchExe "${current}" is not in the zip (exes: ${result.exes.join(", ") || "none"})`);
+  } else {
+    const pick = pickLaunchExe(result.exes);
+    const fallback = clean(fallbackExe);
+    if (pick.none) result.warnings.push("zip contains no .exe");
+    else if (pick.exe) {
+      exeEntry = exes.find((e) => e.name === pick.exe);
+      result.launchExe = pick.exe;
+    } else if (fallback && pick.ambiguous.some((n) => n.toLowerCase() === fallback.toLowerCase())) {
+      exeEntry = byName(fallback);
+      result.launchExe = exeEntry.name;
+    } else result.warnings.push(`launchExe not set: ${pick.ambiguous.length} candidate exes: ${pick.ambiguous.join(", ")}`);
+  }
+  if (exeEntry) {
+    try {
+      result.exeSha256 = await hashZipEntry(zipPath, exeEntry);
+    } catch (err) {
+      result.warnings.push(`could not hash ${exeEntry.name}: ${err.message}`);
+    }
+  }
+  return result;
+}
+
+// Downloads one zip to zipPath, reads its metadata as inspectLocalZip does,
+// and deletes it again. Adds { sha256, sizeBytes }.
 async function inspectZip({ url, zipPath, launchExe = "", fallbackExe = "" }) {
   try {
     const { sha256, sizeBytes } = await download(url, zipPath);
-    const result = { sha256, sizeBytes, warnings: [] };
-    const files = listZipEntries(zipPath).filter((e) => !e.name.endsWith("/"));
-    const exes = files.filter((e) => e.name.toLowerCase().endsWith(".exe"));
-    result.exes = exes.map((e) => e.name);
-
-    const clean = (value) => String(value || "").trim().replace(/\\/g, "/");
-    const byName = (name) => exes.find((e) => e.name.toLowerCase() === name.toLowerCase());
-    let exeEntry = null;
-    const current = clean(launchExe);
-    if (current) {
-      exeEntry = byName(current);
-      if (!exeEntry) result.warnings.push(`launchExe "${current}" is not in the zip (exes: ${result.exes.join(", ") || "none"})`);
-    } else {
-      const pick = pickLaunchExe(result.exes);
-      const fallback = clean(fallbackExe);
-      if (pick.none) result.warnings.push("zip contains no .exe");
-      else if (pick.exe) {
-        exeEntry = exes.find((e) => e.name === pick.exe);
-        result.launchExe = pick.exe;
-      } else if (fallback && pick.ambiguous.some((n) => n.toLowerCase() === fallback.toLowerCase())) {
-        exeEntry = byName(fallback);
-        result.launchExe = exeEntry.name;
-      } else result.warnings.push(`launchExe not set: ${pick.ambiguous.length} candidate exes: ${pick.ambiguous.join(", ")}`);
-    }
-    if (exeEntry) {
-      try {
-        result.exeSha256 = await hashZipEntry(zipPath, exeEntry);
-      } catch (err) {
-        result.warnings.push(`could not hash ${exeEntry.name}: ${err.message}`);
-      }
-    }
-    return result;
+    return { sha256, sizeBytes, ...(await inspectLocalZip({ zipPath, launchExe, fallbackExe })) };
   } finally {
     fs.rmSync(zipPath, { force: true });
   }
 }
 
-module.exports = { download, listZipEntries, hashZipEntry, pickLaunchExe, inspectZip };
+module.exports = { download, listZipEntries, hashZipEntry, pickLaunchExe, inspectLocalZip, inspectZip };

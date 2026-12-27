@@ -19,6 +19,7 @@ const CATALOGUES = [
 const FIELD_GROUPS = [
   ["version", "versionsUrl"],
   ["zipUrl", "sha256", "sizeBytes", "launchExe", "exeSha256"],
+  ["name", "description", "developers", "engine", "license", "homepageUrl", "categories", "playerModes", "inputSupport", "ageRating", "contentDescriptors", "imageUrl", "heroUrl", "images", "videos"],
 ];
 
 // Finds the [start, end) offsets of each object in the top-level array named
@@ -148,4 +149,16 @@ function applyEntryEdits(catalogue, edits) {
   return text;
 }
 
-module.exports = { ROOT, CATALOGUES, findEntrySpans, findField, setField, readCatalogue, applyEntryEdits };
+// Adds a new entry at the top of a catalogue (newest first) and returns the
+// new text. The other entries keep their text exactly.
+function insertEntry(catalogue, entry) {
+  const { text, key, spans } = catalogue;
+  const eol = text.includes("\r\n") ? "\r\n" : "\n";
+  const json = JSON.stringify(entry, null, 2).split("\n").map((line) => "    " + line).join(eol);
+  const at = text.indexOf("[", text.search(new RegExp('"' + key + '"\\s*:\\s*\\['))) + 1;
+  const next = text.slice(0, at) + eol + json + (spans.length ? "," : eol + "  ") + text.slice(at);
+  JSON.parse(next);
+  return next;
+}
+
+module.exports = { ROOT, CATALOGUES, findEntrySpans, findField, setField, readCatalogue, applyEntryEdits, insertEntry };
