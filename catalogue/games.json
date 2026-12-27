@@ -922,9 +922,10 @@
       "name": "Spillways",
       "description": "Because of the tale of the rat man, your friends decided to dare you to explore a sewer. Armed with nothing but a lighter, you must uncover the secrets that lie within. Soon you'll realise all is not as it seems...",
       "developers": [
-        "The Lonely Devs",
         "Isaac Nash",
-        "Katherine Allen"
+        "Katherine Allen",
+        "Thomas Robertson",
+        "Sophia Montauro"
       ],
       "engine": "Unity Engine",
       "categories": [
